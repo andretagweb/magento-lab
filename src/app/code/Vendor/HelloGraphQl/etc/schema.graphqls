@@ -1,0 +1,8 @@
+type Query {
+    hello(name: String!): String @resolver(class: "Vendor\\HelloGraphQl\\Model\\Resolver\\Hello")
+}
+
+type Mutation {
+    setHelloMessage(name: String!): String 
+        @resolver(class: "Vendor\\HelloGraphQl\\Model\\Resolver\\SetHelloMessage")
+}
